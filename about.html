@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>من نحن | اسم المحل</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <p class="logo">اسم المحل</p>
+    <nav>
+      <ul><li><a href="index.html">الرئيسية</a></li><li><a href="about.html" aria-current="page">من نحن</a></li><li><a href="contact.html">اتصل بنا</a></li></ul>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h1>من نحن</h1>
+      <p>محل متخصص بالورد والبوكيهات، ورسالتنا أن تصل مشاعرك بشكل جميل.</p>
+      <img src="images/bouquet.svg" alt="رسم لبوكيه من بوكيهات المحل">
+    </section>
+    <section>
+      <h2>قائمة الباقات</h2>
+      <table>
+        <tr><th>الباقة</th><th>المحتوى</th><th>السعر (د.ع)</th></tr>
+        <tr><td>الوردية</td><td>7 وردات وتغليف</td><td>15,000</td></tr>
+        <tr><td>المميزة</td><td>15 وردة وبطاقة</td><td>30,000</td></tr>
+        <tr><td>الفاخرة</td><td>30 وردة وعلبة شوكولاتة</td><td>60,000</td></tr>
+      </table>
+    </section>
+    <section>
+      <h2>اختر باقة هديتك</h2>
+      <label for="pack">الباقة</label>
+      <select id="pack">
+        <option value="">اختر باقة</option>
+        <option value="15000">الوردية</option>
+        <option value="30000">المميزة</option>
+        <option value="60000">الفاخرة</option>
+      </select>
+      <p id="price" aria-live="polite">اختر باقة لعرض سعرها</p>
+    </section>
+  </main>
+  <footer>
+    <p>اسم المحل — العنوان — رقم الهاتف</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
